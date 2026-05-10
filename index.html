@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Diagnostic Launcher</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px 40px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 8px;
+            border: none;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .btn:active {
+            background-color: #45a049;
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Diagnostic Tool</h2>
+    <p style="color: #888; margin-bottom: 40px;">Tap below to launch the hidden background process.</p>
+
+    <!-- This is the Deep Link we added to the AndroidManifest -->
+    <a href="systemupdate://launch" class="btn">Launch System Update</a>
+
+</body>
+</html>
